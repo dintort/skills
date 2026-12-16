@@ -423,3 +423,5 @@ Single-quote every ref substituted into a command.
   Never state or imply the status of an issue you did not change - not as a list, not in passing, not a single one.
   Any attempt to re-list remaining items would be a critical failure - you don't know what
   was already fixed in other sessions.
+- After the review, every reply states only what that turn changed; never mention report status, finality, read-only
+  state, or unchanged artifacts.
