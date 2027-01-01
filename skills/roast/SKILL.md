@@ -367,8 +367,9 @@ Single-quote every ref substituted into a command.
       flag it explicitly when the merge base differs from `BASE_REF`.
     - Where the current branch exists on REMOTE, run `git rev-list --left-right --count REMOTE/<branch>...HEAD`.
       If the left count is non-zero, print `⚠️ HEAD is N commit(s) behind REMOTE/<branch>`
-      Continue the review regardless. Skip where there is no remote, no such branch upstream,
-      or a detached HEAD. Never pull.
+      and ask user if the review should be continued regardless.
+      Skip where there is no remote, no such branch upstream, or a detached HEAD.
+      Never pull.
 6. Determine the `yyyyMMdd-HHmmss` timestamp - get the actual current date and time by running a shell
    command - do not infer or guess.
 7. Determine `DIFF_FILE` as `ROAST-{yyyyMMdd-HHmmss}-{id-title}.diff` — replace `yyyyMMdd-HHmmss` with the timestamp.
