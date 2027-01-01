@@ -56,6 +56,7 @@ description: Origin → Mechanism → Guardrail. Explains the root cause of a pr
       ```
     - Finish by asking the user what to apply.
         - CRITICAL: Print the suggestion blocks as message text BEFORE asking the question.
+        - CRITICAL: Include the Fix/Guardrail blocks verbatim in the question text of every ask, retries included.
         - CRITICAL: Every option's preview carries the full printed Origin and Mechanism plus the Fix/Guardrail blocks
           that option applies.
         - CRITICAL: Call a structured question tool if available (e.g. `AskUserQuestion`, `ask_user`),
