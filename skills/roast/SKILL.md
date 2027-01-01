@@ -421,8 +421,9 @@ Single-quote every ref substituted into a command.
   Do not add remarks like "I'm leaving the report file unchanged, since it's final".
 - Always refer to the issues by their absolute numbers - never renumber.
 - CRITICAL: In subsequent turns, end the reply at what that turn changed.
-  Never state or imply the status of an issue you did not change - not as a list, not in passing, not a single one.
-  Any attempt to re-list remaining items would be a critical failure - you don't know what
+  Never state or imply the status of an issue you did not change in THIS TURN - not as a list, not in passing,
+  not a single one.
+- Any attempt to re-list remaining items would be a critical failure - you don't know what
   was already fixed in other sessions.
-- After the review, every reply states only what that turn changed; never mention report status, finality, read-only
-  state, or unchanged artifacts.
+- CRITICAL: After the review, every reply states only what that turn changed;
+  never mention report status, finality, read-only state, unchanged artifacts, or remaining issues.
