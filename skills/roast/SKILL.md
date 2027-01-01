@@ -366,7 +366,7 @@ Single-quote every ref substituted into a command.
     - The diff is three-dot, so the review starts at the merge base, not at `BASE_REF`:
       flag it explicitly when the merge base differs from `BASE_REF`.
     - Where the current branch exists on REMOTE, run `git rev-list --left-right --count REMOTE/<branch>...HEAD`.
-      If the left count is non-zero, print `⚠️ HEAD is N commit(s) behind REMOTE/<branch>`
+      If the left count is non-zero, print `⚠️ HEAD is <N> commits behind REMOTE/<branch>`
       and ask user if the review should be continued regardless.
       Skip where there is no remote, no such branch upstream, or a detached HEAD.
       Never pull.
@@ -376,8 +376,8 @@ Single-quote every ref substituted into a command.
 8. Replace `BASE_REF` and `DIFF_FILE` in this command and execute:
    `git --no-pager diff BASE_REF...HEAD --shortstat && git --no-pager diff BASE_REF...HEAD --numstat -p > DIFF_FILE`.
 9. Check the working tree: execute `git status --porcelain`.
-   If it is non-empty, print `⚠️ <N> uncommitted change(s) not included in this review` with paths.
-   Continue review regardless.
+   If it is non-empty, print `⚠️ <N> uncommitted changes not included in this review` with paths
+   and ask user if the review should be continued regardless.
 10. Check diff size: if the changed line count (insertions + deletions from `--shortstat`) exceeds 5000,
     or `DIFF_FILE`'s byte size exceeds 1MB (bash: `wc -c < DIFF_FILE`, PowerShell: `(Get-Item DIFF_FILE).Length`),
     then print a warning right away, before reading the full diff:
